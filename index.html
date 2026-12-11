@@ -582,6 +582,20 @@
   .tel-guide .tg-title b { color:var(--primary-light); }
   .tel-guide p { margin:12px 0 18px; font-family:'Noto Sans JP',sans-serif; font-size:.88rem; line-height:1.9; color:var(--text-light); }
   .tel-guide strong { color:#ffd966; }
+
+  /* ── 客室画像の拡大（ライトボックス） ── */
+  .room-tile { cursor: zoom-in; }
+  .lb { position:fixed; inset:0; z-index:1000; display:none; align-items:center; justify-content:center; background:rgba(0,0,0,.92); padding:56px 64px; }
+  .lb.open { display:flex; }
+  .lb img { max-width:100%; max-height:100%; object-fit:contain; box-shadow:0 10px 40px rgba(0,0,0,.6); }
+  .lb button { position:absolute; background:none; border:1px solid rgba(255,255,255,.45); color:#fff; width:44px; height:44px; border-radius:50%; font-size:1.3rem; line-height:1; cursor:pointer; transition:background .3s,color .3s; }
+  .lb button:hover { background:#fff; color:#0d0d0d; }
+  .lb-close { top:16px; right:16px; }
+  .lb-prev { left:12px; top:50%; transform:translateY(-50%); }
+  .lb-next { right:12px; top:50%; transform:translateY(-50%); }
+  .lb-cap { position:absolute; bottom:16px; left:0; right:0; text-align:center; font-size:.78rem; letter-spacing:.12em; color:#ddd; }
+  .lb.single .lb-prev, .lb.single .lb-next { display:none; }
+  @media (max-width:600px){ .lb { padding:56px 8px; } .lb-prev { left:6px; } .lb-next { right:6px; } }
 </style>
 </head>
 <body>
@@ -654,8 +668,8 @@
     </div>
   </div>
   <div class="ninzu">
-    <div class="t">2名様でも<b>3名様</b>でも、<br>人数で<b>料金は変わりません！</b></div>
-    <div class="s">追加料金なしで最大3名様までご利用OK ／ お友達同士・同性のご利用も大歓迎</div>
+    <div class="t">1名様でも<b>2名様</b>でも、<br>人数で<b>料金は変わりません！</b></div>
+    <div class="s">追加料金なしで最大2名様までご利用OK ／ お友達同士・同性のご利用も大歓迎</div>
   </div>
   <div class="hero-cta">
     <a class="btn btn-tel" href="tel:0745225520">📞 電話で予約 0745-22-5520<small>当日のご連絡も大歓迎・24時間受付</small></a>
@@ -675,17 +689,17 @@
 
     <div class="plan-grid">
       <div class="plan-card rest">
-        <div class="plan-head">3時間の休憩プラン<small>お仕事帰り・ドライブ帰りにぴったり</small></div>
+        <div class="plan-head">5時間の休憩プラン<small>お仕事帰り・ドライブ帰りにぴったり</small></div>
         <div class="plan-cols">
-          <div class="plan-col"><div class="d">月〜木</div><div class="old"><s>3,800</s><span class="yen">円</span></div><div class="p">3,300<span>円</span></div><div class="off">▼ 500円 OFF</div></div>
-          <div class="plan-col"><div class="d">金・土・日・祝・祝前日</div><div class="old"><s>4,800</s><span class="yen">円</span></div><div class="p">4,300<span>円</span></div><div class="off">▼ 500円 OFF</div></div>
+          <div class="plan-col"><div class="d">月〜木</div><div class="old"><s>4,950</s><span class="yen">円</span></div><div class="p">4,450<span>円</span></div><div class="off">▼ 500円 OFF</div></div>
+          <div class="plan-col"><div class="d">金・土・日・祝・祝前日</div><div class="old"><s>5,400</s><span class="yen">円</span></div><div class="p">5,000<span>円</span></div><div class="off">▼ 400円 OFF</div></div>
         </div>
         <p class="plan-memo">※お電話でのご予約のお客様が対象の特別価格です</p>
       </div>
       <div class="plan-card stay">
         <div class="plan-head">宿泊プラン<small>20:00〜翌12:00（最大16時間）</small></div>
         <div class="plan-cols">
-          <div class="plan-col"><div class="d">月〜木</div><div class="old"><s>6,500</s><span class="yen">円</span></div><div class="p">5,500<span>円</span></div><div class="off">▼ 1,000円 OFF</div></div>
+          <div class="plan-col"><div class="d">月〜木</div><div class="old"><s>7,500</s><span class="yen">円</span></div><div class="p">5,500<span>円</span></div><div class="off">▼ 2,000円 OFF</div></div>
           <div class="plan-col"><div class="d">金・土・日・祝・祝前日</div><div class="old"><s>7,800</s><span class="yen">円</span></div><div class="p">6,800<span>円</span></div><div class="off">▼ 1,000円 OFF</div></div>
         </div>
         <p class="plan-memo">※ゆったり最大16時間のロングステイ ／ お電話でのご予約のお客様が対象の特別価格です</p>
@@ -973,8 +987,8 @@
     <span class="section-label">Reservation</span>
     <h2 class="section-title">ご予約はこちら</h2>
     <div class="ninzu inline">
-      <div class="t">2名様でも<b>3名様</b>でも、<br>人数で<b>料金は変わりません！</b></div>
-      <div class="s">追加料金なしで最大3名様までご利用OK</div>
+      <div class="t">1名様でも<b>2名様</b>でも、<br>人数で<b>料金は変わりません！</b></div>
+      <div class="s">追加料金なしで最大2名様までご利用OK</div>
     </div>
     <div class="reserve-grid" style="margin-top:36px;">
       <div class="reserve-card main">
@@ -1012,7 +1026,7 @@
         <a href="https://couples.jp/hotel-details/53732/plan" target="_blank" rel="noopener">予約</a>
       </div>
     </div>
-    <p class="age-note">※当ホテルは18歳未満の方はご利用いただけません。 ※3名様までご利用可能（追加料金なし）。</p>
+    <p class="age-note">※当ホテルは18歳未満の方はご利用いただけません。 ※2名様までご利用可能（追加料金なし）。</p>
   </div>
 </section>
 
@@ -1127,5 +1141,51 @@
   <p style="margin-top:10px; opacity: 0.6;">© VILLA. All rights reserved.</p>
 </footer>
 
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="画像拡大">
+  <button class="lb-close" type="button" aria-label="閉じる">×</button>
+  <button class="lb-prev" type="button" aria-label="前の画像">‹</button>
+  <img id="lb-img" src="" alt="">
+  <button class="lb-next" type="button" aria-label="次の画像">›</button>
+  <div class="lb-cap" id="lb-cap"></div>
+</div>
+<script>
+// 客室画像をクリックで拡大表示（矢印・左右キーで切替、×・背景クリック・Escで閉じる）
+(function(){
+  var lb=document.getElementById('lb'), big=document.getElementById('lb-img'), cap=document.getElementById('lb-cap');
+  var list=[], idx=0;
+  function show(i){
+    idx=(i+list.length)%list.length;
+    var t=list[idx];
+    big.src=t.querySelector('img').src;
+    var no=t.querySelector('.no');
+    cap.textContent=(no?no.textContent+'　':'')+(idx+1)+' / '+list.length;
+  }
+  function open(tile){
+    list=Array.prototype.filter.call(document.querySelectorAll('.room-tile'),function(t){
+      var im=t.querySelector('img'); return im && im.complete && im.naturalWidth>0;
+    });
+    idx=list.indexOf(tile); if(idx<0) return;
+    lb.classList.toggle('single',list.length<2);
+    show(idx); lb.classList.add('open'); document.body.style.overflow='hidden';
+  }
+  function close(){ lb.classList.remove('open'); big.src=''; document.body.style.overflow=''; }
+  document.addEventListener('click',function(e){
+    var t=e.target;
+    if(!lb.classList.contains('open')){
+      var tile=t.closest('.room-tile'); if(tile && tile.querySelector('img')) open(tile);
+      return;
+    }
+    if(t.closest('.lb-prev')) show(idx-1);
+    else if(t.closest('.lb-next')) show(idx+1);
+    else if(t.closest('.lb-close') || t===lb) close();
+  });
+  document.addEventListener('keydown',function(e){
+    if(!lb.classList.contains('open')) return;
+    if(e.key==='Escape') close();
+    else if(e.key==='ArrowLeft') show(idx-1);
+    else if(e.key==='ArrowRight') show(idx+1);
+  });
+})();
+</script>
 </body>
 </html>
