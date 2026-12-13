@@ -596,6 +596,11 @@
   .lb-cap { position:absolute; bottom:16px; left:0; right:0; text-align:center; font-size:.78rem; letter-spacing:.12em; color:#ddd; }
   .lb.single .lb-prev, .lb.single .lb-next { display:none; }
   @media (max-width:600px){ .lb { padding:56px 8px; } .lb-prev { left:6px; } .lb-next { right:6px; } }
+
+  .plan-tag { padding:8px 14px; text-align:center; font-family:'Noto Sans JP',sans-serif; font-size:.8rem; font-weight:700; color:var(--primary-light); background:rgba(212,175,55,.1); border-bottom:1px solid rgba(212,175,55,.25); letter-spacing:.04em; }
+  .plan-col .lbl { display:block; font-size:.66rem; font-weight:700; color:var(--text-muted); letter-spacing:.08em; }
+  .plan-col .lbl-new { color:#ffd966; margin-top:4px; }
+  .plan-col .old s + .yen { margin-left:1px; }
 </style>
 </head>
 <body>
@@ -689,26 +694,29 @@
 
     <div class="plan-grid">
       <div class="plan-card rest">
-        <div class="plan-head">5時間の休憩プラン<small>お仕事帰り・ドライブ帰りにぴったり</small></div>
+        <div class="plan-head">休憩（5時間）<small>お仕事帰り・ドライブ帰りにぴったり</small></div>
+        <div class="plan-tag">📞 ホームページを見たお客様の電話予約</div>
         <div class="plan-cols">
-          <div class="plan-col"><div class="d">月〜木</div><div class="old"><s>4,950</s><span class="yen">円</span></div><div class="p">4,450<span>円</span></div><div class="off">▼ 500円 OFF</div></div>
-          <div class="plan-col"><div class="d">金・土・日・祝・祝前日</div><div class="old"><s>5,400</s><span class="yen">円</span></div><div class="p">5,000<span>円</span></div><div class="off">▼ 400円 OFF</div></div>
+          <div class="plan-col"><div class="d">平日（月〜木）</div><div class="old"><small class="lbl">当日予約</small><s>4,950</s><span class="yen">円</span></div><div class="p"><small class="lbl lbl-new">事前予約</small>4,450<span>円</span></div><div class="off">▼ 事前予約で500円 OFF!!</div></div>
+          <div class="plan-col"><div class="d">休日（金・土・祝前日等）</div><div class="old"><small class="lbl">当日予約</small><s>5,400</s><span class="yen">円</span></div><div class="p"><small class="lbl lbl-new">事前予約</small>4,900<span>円</span></div><div class="off">▼ 事前予約で500円 OFF!!</div></div>
         </div>
-        <p class="plan-memo">※お電話でのご予約のお客様が対象の特別価格です</p>
+        <p class="plan-memo">※事前のお電話でのご予約が対象の価格です</p>
       </div>
       <div class="plan-card stay">
-        <div class="plan-head">宿泊プラン<small>20:00〜翌12:00（最大16時間）</small></div>
+        <div class="plan-head">宿泊（20:00〜翌12:00）<small>16時間ロングステイ ／ 24時間受付</small></div>
+        <div class="plan-tag">📞 ホームページを見たお客様の電話予約</div>
         <div class="plan-cols">
-          <div class="plan-col"><div class="d">月〜木</div><div class="old"><s>7,500</s><span class="yen">円</span></div><div class="p">5,500<span>円</span></div><div class="off">▼ 2,000円 OFF</div></div>
-          <div class="plan-col"><div class="d">金・土・日・祝・祝前日</div><div class="old"><s>7,800</s><span class="yen">円</span></div><div class="p">6,800<span>円</span></div><div class="off">▼ 1,000円 OFF</div></div>
+          <div class="plan-col"><div class="d">月〜木</div><div class="old"><small class="lbl">当日予約</small><s>7,500</s><span class="yen">円</span></div><div class="p"><small class="lbl lbl-new">事前予約</small>6,500<span>円</span></div><div class="off">▼ 事前予約で1,000円 OFF!!</div></div>
+          <div class="plan-col"><div class="d">休日（金・土・祝前日等）</div><div class="old"><small class="lbl">当日予約</small><s>7,800</s><span class="yen">円</span></div><div class="p"><small class="lbl lbl-new">事前予約</small>6,800<span>円</span></div><div class="off">▼ 事前予約で1,000円 OFF!!</div></div>
         </div>
-        <p class="plan-memo">※ゆったり最大16時間のロングステイ ／ お電話でのご予約のお客様が対象の特別価格です</p>
+        <p class="plan-memo">※事前のお電話でのご予約が対象の価格です</p>
       </div>
     </div>
 
     <div class="tel-guide">
-      <div class="tg-title">📞 この特別価格は<b>お電話でのご予約限定</b>です</div>
-      <p>お電話で<strong>「ホームページを見て電話しました。予約したいです」</strong>とお伝えください。<br>リニューアル特別価格でご案内いたします。</p>
+      <div class="tg-title">📞 この価格は<b>お電話での事前予約限定</b>です</div>
+      <p>お電話で<strong>「ホームページを見て電話しました。予約したいです」</strong>とお伝えください。<br>
+      <strong>当日ホテルに到着したら、一度フロント（0745-22-5520）にお電話ください。</strong>ご案内いたします。</p>
       <a class="btn btn-tel" href="tel:0745225520">📞 0745-22-5520<small>24時間受付・当日のご連絡も大歓迎</small></a>
     </div>
 
